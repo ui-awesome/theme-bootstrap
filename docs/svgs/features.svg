@@ -1,52 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" role="img" aria-labelledby="features-title features-description">
     <title id="features-title">Bootstrap theme features</title>
-    <desc id="features-description">Bootstrap 5 and Bootstrap 6 alpha themes provide semantic recipes, explicit configuration, form field styling, safe defaults, and markup-only rendering. Bootstrap 6 navigation is static; applications load browser assets separately.</desc>
+    <desc id="features-description">Bootstrap 5 and Bootstrap 6 alpha themes style components, form fields and other widgets with one immutable theme, follow the color mode, connect the script of Bootstrap and answer for every part. Applications load the files of Bootstrap.</desc>
     <style>
         text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-        .card { fill: #e6f4ea; stroke: #a7cdb3; stroke-width: 1; }
-        .title { font-weight: 700; font-size: 18px; fill: #1a202c; }
-        .content { font-size: 15px; fill: #4a5568; }
+        .box-bg { fill: rgba(31, 136, 61, 0.1); }
+        .title { font-weight: 700; font-size: 16px; fill: #000000; }
+        .content { font-size: 13px; fill: #333333; }
+
+        @media (prefers-color-scheme: dark) {
+            .box-bg { fill: rgba(31, 136, 61, 0.2); }
+            .title { fill: #ffffff; }
+            .content { fill: #ffffff; }
+        }
     </style>
     <g>
-        <rect class="card" x="20" y="20" width="570" height="100" rx="6"/>
+        <rect class="box-bg" x="20" y="20" width="570" height="100" rx="6"/>
         <rect x="20" y="20" width="4" height="100" fill="#1f883d"/>
         <text class="title" x="40" y="52">Two Bootstrap Themes</text>
-        <text class="content" x="40" y="80">Bootstrap 5 and Bootstrap 6 alpha recipes</text>
-        <text class="content" x="40" y="102">Choose matching browser assets</text>
+        <text class="content" x="40" y="80">Bootstrap 5.3 and Bootstrap 6 alpha</text>
+        <text class="content" x="40" y="102">The same parts and variants in both</text>
     </g>
     <g>
-        <rect class="card" x="610" y="20" width="570" height="100" rx="6"/>
+        <rect class="box-bg" x="610" y="20" width="570" height="100" rx="6"/>
         <rect x="610" y="20" width="4" height="100" fill="#1f883d"/>
-        <text class="title" x="630" y="52">Semantic Recipes</text>
-        <text class="content" x="630" y="80">Describe components with contexts</text>
-        <text class="content" x="630" y="102">and variants, separate from presentation</text>
+        <text class="title" x="630" y="52">Components and Fields</text>
+        <text class="content" x="630" y="80">Alerts, menus, navbars, dropdowns</text>
+        <text class="content" x="630" y="102">and every control of a form</text>
     </g>
     <g>
-        <rect class="card" x="20" y="140" width="570" height="100" rx="6"/>
+        <rect class="box-bg" x="20" y="140" width="570" height="100" rx="6"/>
         <rect x="20" y="140" width="4" height="100" fill="#1f883d"/>
-        <text class="title" x="40" y="172">Explicit Configuration</text>
-        <text class="content" x="40" y="200">Pass Config explicitly to components</text>
-        <text class="content" x="40" y="222">No global theme or hidden initialization</text>
+        <text class="title" x="40" y="172">Your Own Widgets</text>
+        <text class="content" x="40" y="200">Map their parts to buttons, tables,</text>
+        <text class="content" x="40" y="222">badges and pages with one call</text>
     </g>
     <g>
-        <rect class="card" x="610" y="140" width="570" height="100" rx="6"/>
+        <rect class="box-bg" x="610" y="140" width="570" height="100" rx="6"/>
         <rect x="610" y="140" width="4" height="100" fill="#1f883d"/>
-        <text class="title" x="630" y="172">Form Field Styling</text>
-        <text class="content" x="630" y="200">Controls, labels, hints, and validation</text>
-        <text class="content" x="630" y="222">One theme for components and fields</text>
+        <text class="title" x="630" y="172">Light and Dark Mode</text>
+        <text class="content" x="630" y="200">Follows data-bs-theme, with no color</text>
+        <text class="content" x="630" y="222">that belongs to one mode</text>
     </g>
     <g>
-        <rect class="card" x="20" y="260" width="570" height="100" rx="6"/>
+        <rect class="box-bg" x="20" y="260" width="570" height="100" rx="6"/>
         <rect x="20" y="260" width="4" height="100" fill="#1f883d"/>
-        <text class="title" x="40" y="292">Safe Defaults</text>
-        <text class="content" x="40" y="320">Unknown contexts retain defaults</text>
-        <text class="content" x="40" y="342">Bootstrap 6 alpha navbars stay static</text>
+        <text class="title" x="40" y="292">Complete by Design</text>
+        <text class="content" x="40" y="320">A part without an answer fails when</text>
+        <text class="content" x="40" y="342">the theme is created, not in the page</text>
     </g>
     <g>
-        <rect class="card" x="610" y="260" width="570" height="100" rx="6"/>
+        <rect class="box-bg" x="610" y="260" width="570" height="100" rx="6"/>
         <rect x="610" y="260" width="4" height="100" fill="#1f883d"/>
-        <text class="title" x="630" y="292">Markup Only</text>
-        <text class="content" x="630" y="320">Renders Bootstrap classes and attributes</text>
-        <text class="content" x="630" y="342">Applications provide browser behavior</text>
+        <text class="title" x="630" y="292">Ready for the Script</text>
+        <text class="content" x="630" y="320">Buttons carry the hooks of Bootstrap;</text>
+        <text class="content" x="630" y="342">the page loads its files</text>
     </g>
 </svg>

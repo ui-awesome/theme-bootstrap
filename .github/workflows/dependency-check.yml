@@ -17,4 +17,4 @@ permissions:
 
 jobs:
   composer-require-checker:
-    uses: php-forge/actions/.github/workflows/composer-require-checker.yml@72def618dcf8a77705c26faa53e9f8b1dc1f53bb # v3.0.1
+    uses: yii2-framework/actions/.github/workflows/composer-require-checker.yml@b502ea58339eaa47fa9a6a5245b233e70a4cde24 # v2.0.11

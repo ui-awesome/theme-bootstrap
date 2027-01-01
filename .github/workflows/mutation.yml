@@ -17,8 +17,9 @@ permissions:
 
 jobs:
   mutation:
-    uses: php-forge/actions/.github/workflows/infection.yml@72def618dcf8a77705c26faa53e9f8b1dc1f53bb # v3.0.1
+    uses: yii2-framework/actions/.github/workflows/infection.yml@b502ea58339eaa47fa9a6a5245b233e70a4cde24 # v2.0.11
     with:
+      command-options: --threads=max
       phpstan: true
     secrets:
       STRYKER_DASHBOARD_API_KEY: ${{ secrets.STRYKER_DASHBOARD_API_KEY }}

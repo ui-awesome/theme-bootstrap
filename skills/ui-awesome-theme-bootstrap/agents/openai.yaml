@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Awesome Theme Bootstrap"
+  short_description: "Style components, fields and widgets with Bootstrap"
+  default_prompt: "Use $ui-awesome-theme-bootstrap to style a UI Awesome component, a form field or my own widget with Bootstrap."
