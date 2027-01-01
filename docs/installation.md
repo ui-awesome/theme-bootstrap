@@ -3,7 +3,7 @@
 The package requires PHP 8.4 or later.
 
 ```bash
-composer require ui-awesome/theme-bootstrap:^0.1
+composer require ui-awesome/theme-bootstrap:^0.2
 ```
 
 Composer also installs `ui-awesome/html-core-component` and `ui-awesome/html-field`, whose parts the themes answer for,

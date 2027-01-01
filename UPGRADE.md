@@ -3,6 +3,24 @@
 Each release lists first what every project has to do, then the cases that apply only to some projects. When upgrading
 across several releases, apply them in order, oldest first.
 
+## 0.2.0
+
+### Every project (0.2.0)
+
+1. Update the package:
+
+   ```bash
+   composer require ui-awesome/theme-bootstrap:^0.2 --with-all-dependencies
+   ```
+
+   If `composer.json` lists `ui-awesome/html-core-component`, add `ui-awesome/html-core-component:^0.7` to the command.
+
+### Only if the project does one of these (0.2.0)
+
+- **Extends `base\BaseItemList` of `ui-awesome/html-core-component`, or uses its `internal\Control` or
+  `internal\ItemParts`.** Apply the
+  [HTML Core Component `0.7.0` guide](https://github.com/ui-awesome/html-core-component/blob/main/UPGRADE.md#070).
+
 ## 0.1.0
 
 ### Only if the project installs `ui-awesome/html-theme` from `dev-main` (0.1.0)
