@@ -28,7 +28,7 @@
     },
     "require": {
         "php": "^8.4",
-        "ui-awesome/html-core-component": "^0.6",
+        "ui-awesome/html-core-component": "^0.7",
         "ui-awesome/html-field": "^0.3",
         "ui-awesome/theme": "^0.1"
     },

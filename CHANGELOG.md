@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 0.1.1 Under development
 
+- chore: require `ui-awesome/html-core-component` `^0.7`.
+
 ## 0.1.0 January 1, 2027
 
 - feat: initial development release.
