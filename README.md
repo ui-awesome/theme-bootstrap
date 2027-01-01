@@ -40,7 +40,7 @@
 ### Installation
 
 ```bash
-composer require ui-awesome/theme-bootstrap:^0.1
+composer require ui-awesome/theme-bootstrap:^0.2
 ```
 
 The package requires PHP `8.4` or later and installs the components, the form fields and the form model that it styles.
