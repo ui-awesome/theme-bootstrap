@@ -45,8 +45,7 @@ final readonly class Report implements Stringable
         . Html::inline(
             Table::TD,
             $paid,
-            encode:
-            false,
+            encode: false,
         );
         $page = Html::inline(
             Inline::A,

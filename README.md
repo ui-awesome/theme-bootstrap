@@ -102,7 +102,7 @@ $form = new FormFactory()
     ->submit(
         [
             'SignUp' => [
-                'email' => 'ada@example', 
+                'email' => 'ada@example',
                 'plan' => 'team',
             ],
         ],
@@ -120,7 +120,7 @@ echo NavBar::tag()
         Menu::tag()
             ->currentPath('/sign-up')
             ->items(
-                new Item('Prices', '/prices'), 
+                new Item('Prices', '/prices'),
                 new Item('Sign up', '/sign-up'),
             ),
     ), "\n";
@@ -283,30 +283,30 @@ final readonly class Report implements Stringable
         }
 
         return implode(
-            "\n", 
+            "\n",
             [
                 Html::void(
-                    Voids::INPUT, 
+                    Voids::INPUT,
                     $this->theme->attributes(
-                        ReportPart::SEARCH, 
+                        ReportPart::SEARCH,
                         [
-                            'aria-label' => 'Order', 
+                            'aria-label' => 'Order',
                             'name' => 'q',
                         ],
                     ),
                 ),
                 Html::inline(
-                    Inline::A, 
-                    'Download', 
+                    Inline::A,
+                    'Download',
                     $this->theme->attributes(
-                        ReportPart::DOWNLOAD, 
+                        ReportPart::DOWNLOAD,
                         ['href' => '/orders.csv'],
                     ),
                 ),
                 Html::element(
-                    Table::TABLE, 
-                    implode("\n", $rows), 
-                    $this->theme->attributes(ReportPart::TABLE), 
+                    Table::TABLE,
+                    implode("\n", $rows),
+                    $this->theme->attributes(ReportPart::TABLE),
                     encode: false,
                 ),
             ],
@@ -324,13 +324,13 @@ $theme = Theme::compose(
         static fn(ReportPart $part): array => $bootstrap->attributes(
             match ($part) {
                 ReportPart::DOWNLOAD => [
-                    ButtonVariant::OUTLINE_SECONDARY, 
+                    ButtonVariant::OUTLINE_SECONDARY,
                     ButtonVariant::SMALL,
                 ],
                 ReportPart::PAID => BadgeVariant::SUCCESS,
                 ReportPart::SEARCH => FieldPart::CONTROL,
                 ReportPart::TABLE => [
-                    TablePart::ROOT, 
+                    TablePart::ROOT,
                     TablePart::STRIPED,
                 ],
             },
